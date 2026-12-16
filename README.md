@@ -57,3 +57,7 @@ The study cost about $8 on Modal (CPU only). Data comes from the RCAEval Hugging
 ## CEI reference
 
 P. Pokharel, "Evaluation of the CEI Framework: Enterprise Cloud Governance in Multi-Tier Distributed Environments", Future Technologies Conference (FTC) 2026.
+
+## License
+
+MIT. See [LICENSE](LICENSE). To cite this work, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
